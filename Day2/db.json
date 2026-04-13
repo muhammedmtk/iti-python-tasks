@@ -1,0 +1,32 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "first_name": "mohamed",
+            "last_name": "ahmed",
+            "email": "mt837022@gmail.com",
+            "password": "1234567890",
+            "mobile": "01276051294"
+        },
+        {
+            "id": 2,
+            "first_name": "mohamed",
+            "last_name": "ahmed",
+            "email": "mttka@gmail.com",
+            "password": "1234567890",
+            "mobile": "01227037095"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "owner_id": 1,
+            "title": "javascript",
+            "details": "this is greatproject \u001b[D\u001b[D\u001b[D\u001b[D",
+            "target": "200",
+            "start_date": "2026-05-20",
+            "end_date": "2026-05-30"
+        }
+    ],
+    "login": []
+}
